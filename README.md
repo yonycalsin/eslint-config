@@ -1,27 +1,28 @@
-# eslint-config-import-sort
+# eslint-plugin-import-sort
+
 
 ## Installation
 
 ```bash
 # Using npm
-npm install --save org/eslint-config-import-sort@latest
+npm install --save org/eslint-plugin-import-sort@latest
 
 # Using yarn
-yarn add org/eslint-config-import-sort@latest
+yarn add org/eslint-plugin-import-sort@latest
 ```
 
 ## Usage
 
 > eslintrc.js
 
-```json
+```jsonc
 // for react
 {
-    extends: ["org/eslint-config-import-sort/react"]
+    extends: ['plugin:org/import-sort/react']
 }
 
 // for node
 {
-    extends: ["org/eslint-config-import-sort/node"]
+    extends: ['plugin:org/import-sort/node']
 }
-```
+```
