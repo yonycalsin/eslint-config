@@ -1,6 +1,6 @@
 {
   "name": "@yonycalsin/eslint-plugin-import-sort",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "homepage": "https://github.com/yonycalsin/eslint-configs#readme",
   "dependencies": {
     "eslint-plugin-simple-import-sort": "7.0.0"
