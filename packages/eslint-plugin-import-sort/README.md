@@ -37,11 +37,6 @@ yarn add @yonycalsin/eslint-plugin-import-sort@latest
 }
 ```
 
-## Stay in touch
-
-- Github [@yonycalsin](https://github.com/yonycalsin)
-- Twitter [@yonycalsin](https://twitter.com/yonycalsin)
-
 ## License
 
 `@yonycalsin/eslint-plugin-import-sort` under [License.](LICENSE)
