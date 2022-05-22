@@ -1,6 +1,6 @@
 {
   "name": "@yonycalsin/eslint-config-prettier",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "homepage": "https://github.com/yonycalsin/eslint-config#readme",
   "dependencies": {
     "eslint-config-prettier": "8.5.0",
