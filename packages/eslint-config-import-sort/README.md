@@ -1,3 +1,3 @@
 # eslint-config-import-sort
 
-We recommend installing [org/eslint-plugin-import-sort](https://github.com/yonycalsin/eslint-config/tree/master/packages/eslint-plugin-import-sort) instead of this package.
+⚠️ We recommend installing repo/eslint-plugin-import-sort instead of this package.
