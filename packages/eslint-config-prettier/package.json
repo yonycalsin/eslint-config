@@ -1,0 +1,15 @@
+{
+  "name": "@yonycalsin/eslint-config-prettier",
+  "version": "1.0.6",
+  "homepage": "https://github.com/yonycalsin/eslint-config#readme",
+  "dependencies": {
+    "eslint-config-prettier": "8.5.0",
+    "eslint-plugin-prettier": "4.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "main.js"
+  ]
+}
