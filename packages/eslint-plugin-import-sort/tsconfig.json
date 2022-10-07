@@ -1,0 +1,4 @@
+{
+  "extends": "@org/eslint-configs-tsconfig/node.json",
+  "include": ["."]
+}
