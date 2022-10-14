@@ -15,6 +15,8 @@ yarn add org/eslint-plugin-import-sort@latest
 
 > eslintrc.js
 
+Extending configs
+
 ```jsonc
 // for react
 {
@@ -25,4 +27,20 @@ yarn add org/eslint-plugin-import-sort@latest
 {
     extends: ['plugin:org/import-sort/node']
 }
+```
+
+Using rules
+
+module.exports = {
+  plugins: ['org/import-sort'],
+  rules: {
+    'org/import-sort/typescript-react-imports': 'error',
+    'org/import-sort/typescript-react-exports': 'error',
+  },
+}
+
+you can also send the custom modules
+
+```ts
+'org/import-sort/typescript-react-imports': ['error', { modules: ["analytics", "screens", "utils] }],
 ```
