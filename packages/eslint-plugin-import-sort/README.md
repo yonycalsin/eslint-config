@@ -41,8 +41,8 @@ module.exports = {
 }
 ```
 
-you can also send the custom modules
+you can also custom the modules
 
 ```ts
-'org/import-sort/typescript-react-imports': ['error', { modules: ["analytics", "screens", "utils] }],
+'org/import-sort/typescript-react-imports': ['error', { modules: ["analytics", "screens", "utils"] }],
 ```
