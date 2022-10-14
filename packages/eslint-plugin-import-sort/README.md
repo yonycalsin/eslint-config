@@ -31,6 +31,7 @@ Extending configs
 
 Using rules
 
+```js
 module.exports = {
   plugins: ['org/import-sort'],
   rules: {
@@ -38,6 +39,7 @@ module.exports = {
     'org/import-sort/typescript-react-exports': 'error',
   },
 }
+```
 
 you can also send the custom modules
 
