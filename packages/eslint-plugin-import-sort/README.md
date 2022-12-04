@@ -57,7 +57,6 @@ you can also customize the modules
 '@yonycalsin/import-sort/typescript-react-imports': ['error', { modules: ["analytics", "screens", "utils"] }],
 ```
 
-
 ## License
 
 `@yonycalsin/eslint-plugin-import-sort` under [License.](LICENSE)
