@@ -1,6 +1,6 @@
 {
   "name": "@yonycalsin/eslint-config-import-sort",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "files": [],
   "publishConfig": {
     "access": "public"
