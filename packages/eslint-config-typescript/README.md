@@ -16,6 +16,6 @@ yarn add org/eslint-config-typescript
 
 ```jsonc
 {
-  "extends": ["org/typescript"]
+  "extends": ["org/typescript"],
 }
 ```
