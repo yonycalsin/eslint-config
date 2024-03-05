@@ -16,6 +16,6 @@ yarn add org/eslint-config-prettier@latest
 
 ```jsonc
 {
-  "extends": ["org/prettier"]
+  "extends": ["org/prettier"],
 }
 ```

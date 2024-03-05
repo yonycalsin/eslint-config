@@ -19,7 +19,7 @@ yarn add org/eslint-config-typescript org/eslint-config-react
   "root": true,
   "extends": ["org/typescript", "org/react"],
   "parserOptions": {
-    "project": "./tsconfig.json"
-  }
+    "project": "./tsconfig.json",
+  },
 }
 ```
