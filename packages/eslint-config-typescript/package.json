@@ -1,6 +1,6 @@
 {
   "name": "@yonycalsin/eslint-config-typescript",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "main": "main.js",
   "files": [
     "main.js"
