@@ -1,6 +1,6 @@
 {
   "name": "@yonycalsin/eslint-plugin-import-sort",
-  "version": "5.4.4",
+  "version": "5.4.5",
   "main": "./dist/main.js",
   "module": "./dist/main.mjs",
   "types": "./dist/main.d.ts",
